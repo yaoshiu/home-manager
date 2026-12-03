@@ -4,7 +4,7 @@
     enable = true;
     settings = {
       user.name = "Fay Ash";
-      user.email = "root@fayash.me";
+      user.email = "root@faya.sh";
     };
     attributes = [
       "*.rs diff=rust"
