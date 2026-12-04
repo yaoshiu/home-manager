@@ -1,7 +1,8 @@
-{ lib, ... }:
+{ lib, config, ... }:
 {
   programs.zsh = {
     enable = true;
+    dotDir = "${config.xdg.configHome}/zsh";
     defaultKeymap = "viins";
     syntaxHighlighting = {
       enable = true;
