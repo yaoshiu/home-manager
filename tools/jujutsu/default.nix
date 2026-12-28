@@ -2,8 +2,10 @@
   programs.jujutsu = {
     enable = true;
     settings = {
-      email = "root@faya.sh";
-      name = "Fay Ash";
+      user = {
+        email = "root@faya.sh";
+        name = "Fay Ash";
+      };
     };
   };
 }
