@@ -1,7 +1,6 @@
 { ... }: {
   programs.difftastic = {
     enable = true;
-    git.enable = true;
   };
 
   programs.lazygit.settings = {

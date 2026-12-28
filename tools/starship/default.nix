@@ -2,10 +2,13 @@
 {
   programs.starship = {
     enable = true;
-  };
-
-  xdg.configFile.starship = {
-    source = ./config;
-    recursive = true;
+    settings = {
+      vcs = {
+        order = [
+          "jj"
+          "git"
+        ];
+      };
+    };
   };
 }

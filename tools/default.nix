@@ -24,5 +24,6 @@
     ./clip
     ./glab
     ./difftastic
+    ./jujutsu
   ];
 }
